@@ -67,7 +67,7 @@ function App() {
       <main className="carousel-section">
 
         <div className="section-heading">
-          <span className="tag">IMAGE GALLERY</span>
+          <span className="tag">IMAGE CAROUSEL</span>
 
         </div>
 

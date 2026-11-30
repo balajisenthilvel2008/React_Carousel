@@ -555,6 +555,10 @@ createRoot(document.getElementById('root')).render(
 
 ![alt text](Carousel/img/image.png)
 
+<br>
+
+![alt text](Carousel/img/image-1.png)
+
 
 ## RESULT
 The program for creating Image Carousel using React is executed successfully.
